@@ -1,0 +1,49 @@
+[project]
+name = "geo-absa-vu"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "joblib>=1.5.3",
+    "json-repair>=0.59.4",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.10.8",
+    "orjson>=3.11.8",
+    "pandas>=3.0.2",
+    "pyahocorasick>=2.3.0",
+    "pydantic>=2.13.3",
+    "scikit-learn>=1.8.0",
+    "sentence-transformers>=5.4.1",
+    "textacy>=0.13.0",
+    "torch>=2.11.0",
+    "transformers>=5.6.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.11",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+lint.select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "SIM", # flake8-simplify
+]
+
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "build",
+    "dist",
+]
